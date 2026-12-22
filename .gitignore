@@ -1,0 +1,14 @@
+# credentials & session — never commit these
+credentials.json
+session.json
+
+# per-account state (routine ids of YOUR account)
+protected.json
+created.json
+known_routine_ids.json
+
+# generated catalog (rebuild your own with `smartgym discover-catalog`)
+catalog/
+
+__pycache__/
+*.pyc
