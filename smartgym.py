@@ -430,7 +430,7 @@ def _resolve_range(ids, found, invalid, stats):
 def cmd_discover(a):
     found = _load_catalog_full()
     invalid = _load_invalid()
-    hi_default = max([int(e) for e in found] + list(invalid) + [0]) + 100
+    hi_default = max(max([int(e) for e in found] + list(invalid) + [0]) + 100, 1000)
     lo = a.from_id
     hi = a.to_id if a.to_id else hi_default
     candidates = [i for i in range(lo, hi + 1)

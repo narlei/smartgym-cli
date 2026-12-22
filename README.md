@@ -55,7 +55,7 @@ rebuilds itself from the API:
 
 ```console
 $ smartgym discover-catalog
-discover-catalog: catalog has 0, known invalid 0, scanning 836 candidate ids in 1..836
+discover-catalog: catalog has 0, known invalid 0, scanning 1000 candidate ids in 1..1000
 done: 735 new exercises, 265 new invalid ids, catalog total 735
 ```
 
@@ -83,7 +83,7 @@ $ export SMARTGYM_EMAIL="you@example.com"
 $ export SMARTGYM_PASSWORD="your-password"
 $ export SMARTGYM_TIMEZONE="America/Sao_Paulo"   # optional, default UTC
 $ ./smartgym auth
-login SUCCESS — user id 11449, token cached in session.json
+login SUCCESS — user id 12345, token cached in session.json
 $ ./smartgym discover-catalog     # one-time: builds your catalog
 $ ./smartgym exercises --search bench
 211	Bench Press
